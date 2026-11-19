@@ -59,7 +59,7 @@ services:
     },
        {
       name: "Pilates",
-      summary: "Sesiuni de grup | Luni 09:00-10:00 | Joi 10:00 - 11:00 ",
+      summary: "Sesiuni de grup | Miercuri 18:00 - 19:00 ",
       description:
         [
           "Metoda Pilates este un sistem complet de exerciții care dezvoltă forța profundă, flexibilitatea și conștientizarea corporală. Este o formă de mișcare conștientă în care respirația, postura și controlul mișcării devin un tot unitar. Accentul cade pe activarea centrului de putere – așa-numitul powerhouse – care susține întreaga structură corporală și ne ajută să ne mișcăm cu ușurință și grație în viața de zi cu zi.",
