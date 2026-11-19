@@ -59,7 +59,7 @@ services:
     },
     {
       name: "Pilates",
-      summary: "Group sessions | Monday 09:00–10:00 | Thursday 10:00–11:00",
+      summary: "Group sessions | Wednesday 18:00 - 19:00",
       description:
         [
           "The Pilates method is a complete system of exercises that develops deep strength, flexibility, and body awareness. It is a form of conscious movement where breath, posture, and control come together as one. The focus is on activating the core — the powerhouse — which supports the entire body structure and helps us move with ease and grace in everyday life.",
