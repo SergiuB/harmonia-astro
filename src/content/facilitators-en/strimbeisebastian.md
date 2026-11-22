@@ -8,7 +8,7 @@ services:
   [
      {
       name: "BodyFlow Fusion",
-      summary: "Table Thai, Lomi Lomi, Abdominal Shiatsu, Therapeutic, Somatic Release : Full body & key points",
+      summary: "OsteoThai, Myofascial, Terapeutic, Deep Tissue, Somatic Release",
       isGroup: true,
       price: "420lei",
       duration: "120min",
@@ -23,16 +23,8 @@ services:
       reserveLink: "https://wa.link/c0zkow",
     },
     {
-      name: "Chiropractic & Osteopathy",
-      summary: "HVLA Techniques : Full body & key points",
-      isGroup: true,
-      price: "250lei",
-      duration: "60min",
-      reserveLink: "https://wa.link/c0zkow",
-    },
-    {
       name: "Thai Massage",
-      summary: "Energy meridians : Stretching : Acupressure : Full body",
+      summary: "On the massage mat – Flow Stretching, Energy Meridians & Acupressure",
       isGroup: true,
       price: "350lei",
       duration: "90min",
@@ -46,6 +38,14 @@ services:
       duration: "120min",
       reserveLink: "https://wa.link/c0zkow",
     },
+        {
+      name: "Chiropractic & Osteopathy",
+      summary: "HVLA Techniques : Full body & key points",
+      isGroup: true,
+      price: "250lei",
+      duration: "60min",
+      reserveLink: "https://wa.link/c0zkow",
+    },
   ]
 location: "Harmonia Terra, Bucharest"
 locationUrl: "https://maps.app.goo.gl/pc7JtBoy2rN24LvGA"
@@ -57,10 +57,12 @@ contact:
   whatsapp: "https://wa.link/9y82ve"
 ---
 
-For me, massage is not just a profession — it is a living art, a dialogue beyond words, and a sacred space of transformation. For nearly two years, I have been working with massage therapy, conscious touch, and sound healing.
+For me, massage is not just a profession; it is a living art, a dialogue beyond words, and a sacred space for transformation. I have nearly three years of experience in massage therapy, bodywork, holistic practices, and personal guidance.
 
-This journey began within. Through deep inner work, I realized that I not only have the ability, but also a genuine calling to support others and to create a safe space for them. In my sessions, personalized techniques blend harmoniously with a holistic approach and the imprint of the soul, facilitating a natural healing process for body, mind, and spirit.
+I began this journey within myself. Through deep personal work, I came to realise that I not only have the ability, but also a genuine calling to support others and create a safe space for them. In my sessions, personalised techniques blend harmoniously with a holistic approach and the unique expression of my own essence, creating the conditions for a natural process of healing and reconnection between body, mind, and spirit.
 
-Over time, I have obtained multiple certifications in various massage traditions and therapeutic approaches that I resonate with. I continuously refine and develop the experience I offer, so I can respond intuitively and effectively to the unique needs of each individual.
+Over time, I have earned multiple certifications in various massage traditions and therapeutic approaches that resonated with me. I continuously refine and expand my knowledge and practice to respond intuitively and effectively to each person's individual needs.
 
-My practice includes Therapeutic Massage, Thai Massage, Lomi Lomi, Cupping Therapy, Deep Tissue, Reflexology, Shiatsu, Energy Massage, and techniques from Chiropractic and Holistic Osteopathy. I am especially drawn to stretching, fluid movement, and creating a natural flow throughout the session. For me, the connection between therapist and client is essential — as is the subtle connection with the Divine, which guides the entire process.
+My practice includes Therapeutic Massage, OsteoThai Massage, Myofascial Release, Lomi Lomi, Cupping Therapy, Deep Tissue Massage, Reflexology, Shiatsu, Energetic Massage, as well as techniques inspired by Chiropractic and Holistic Osteopathy.
+
+I am particularly drawn to stretching, fluid movement, and creating a natural flow throughout each session. For me, the connection between therapist and client is essential, as is the subtle connection with the Divine, which guides the entire process.
