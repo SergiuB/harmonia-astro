@@ -34,7 +34,7 @@ Sistemul nervos parasimpatic se activează starea de rest and digest, ceea ce ex
           "Te aștept cu bucurie 🤗",
         ], 
         price: "70 lei", 
-        duration: "75 min", 
+        duration: "60 min", 
         reserveLink: "https://wa.link/coa8of",
         },
          { 
@@ -59,7 +59,7 @@ Sistemul nervos parasimpatic se activează starea de rest and digest, ceea ce ex
           "Te aștept cu bucurie 🤗",
         ], 
         price: "230 lei", 
-        duration: "4 x 75 min", 
+        duration: "4 x 60 min", 
         reserveLink: "https://wa.link/coa8of",
         },
               { 
@@ -84,7 +84,7 @@ Sistemul nervos parasimpatic se activează starea de rest and digest, ceea ce ex
           "Te aștept cu bucurie 🤗",
         ], 
         price: "390 lei", 
-        duration: "8 x 75 min", 
+        duration: "8 x 60 min", 
         reserveLink: "https://wa.link/coa8of", 
         },
   ]
