@@ -34,7 +34,7 @@ The parasympathetic nervous system is activated, the state of rest and digest, w
           "I look forward to welcoming you 🤗",
         ], 
         price: "70 lei", 
-        duration: "75 min", 
+        duration: "60 min", 
         reserveLink: "https://wa.link/f0ip7o",
         },
          { 
@@ -59,7 +59,7 @@ The parasympathetic nervous system is activated, the state of rest and digest, w
           "I look forward to welcoming you 🤗",
         ], 
         price: "230 lei", 
-        duration: "4 x 75 min", 
+        duration: "4 x 60 min", 
         reserveLink: "https://wa.link/f0ip7o",
         },
               { 
@@ -84,7 +84,7 @@ The parasympathetic nervous system is activated, the state of rest and digest, w
           "I look forward to welcoming you 🤗",
         ], 
         price: "390 lei", 
-        duration: "8 x 75 min", 
+        duration: "8 x 60 min", 
         reserveLink: "https://wa.link/f0ip7o", 
         },
   ]
