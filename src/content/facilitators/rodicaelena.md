@@ -1,16 +1,10 @@
-
 ---
-name: "Rodica Elena Nastase"
-featuredIndex: 3
+name: "Rodica Năstase"
+featuredIndex: 10
 images: ["../images/rodica/Rodica.png"]
-tags: ["Terapeut Osteopat", "Terapeut Manual", "Masaj Terapeutic"]
+tags: ["Terapeut", "Osteopat", "Masaj Terapeutic"]
 activities:
-  [
-    "masaj",
-    "alte-servicii",
-    "masaj"
-    "osteopat"
-  ]
+  ["masaj", "osteopatie"]
 services:
   [
     {
@@ -20,12 +14,12 @@ services:
         "Osteopatia privește corpul ca pe un întreg, considerând că toate structurile și sistemele sale sunt interconectate și influențează reciproc modul în care funcționează organismul.",
         "Tratamentul osteopatic utilizează o gamă variată de tehnici manuale, adaptate nevoilor fiecărei persoane. Acestea pot include tehnici fasciale, viscerale, craniene și structurale.",
         "Prin abordarea sa integrativă, osteopatia urmărește să redea corpului libertatea fiziologică de mișcare, să susțină capacitatea naturală de autoreglare și să contribuie la restabilirea echilibrului funcțional (homeostaziei).",
-        "Fiecare sesiune este adaptată particularităților corpului și urmărește îmbunătățirea mobilității, reducerea tensiunilor și susținerea stării generale de bine."
+        "Fiecare sesiune este adaptată particularităților corpului și urmărește îmbunătățirea mobilității, reducerea tensiunilor și susținerea stării generale de bine.",
       ],
       isGroup: true,
       price: "300lei",
       duration: "60min",
-      reserveLink: "https://wa.link/qfvsag"
+      reserveLink: "https://wa.link/qfvsag",
     },
     {
       name: "Masaj Terapeutic",
@@ -34,12 +28,12 @@ services:
         "Masajul terapeutic este o formă de terapie manuală care utilizează manevre adaptate și intensități variabile pentru a aborda tensiunile musculare, disconfortul fizic și limitările de mobilitate.",
         "Prin utilizarea unor tehnici specifice, adaptate particularităților și nevoilor fiecărei persoane, se acționează asupra țesuturilor moi pentru a susține relaxarea musculară, circulația locală și recuperarea funcțională.",
         "Fiecare ședință este personalizată, ținând cont de starea corpului, zonele care necesită atenție și obiectivele terapeutice ale persoanei.",
-        "O abordare atentă și individualizată, dedicată îmbunătățirii confortului corporal și redobândirii libertății de mișcare."
+        "O abordare atentă și individualizată, dedicată îmbunătățirii confortului corporal și redobândirii libertății de mișcare.",
       ],
       isGroup: true,
       price: "450lei",
       duration: "90min",
-      reserveLink: "https://wa.link/qfvsag"
+      reserveLink: "https://wa.link/qfvsag",
     },
     {
       name: "Masaj Somatic",
@@ -48,12 +42,12 @@ services:
         "Masajul somatic este o formă de terapie prin atingere conștientă și blândă, care urmărește eliberarea tensiunilor acumulate în corp și îmbunătățirea relației dintre corp și minte.",
         "Prin tehnici de masaj adaptate nevoilor fiecărei persoane, sesiunea urmărește relaxarea musculaturii, creșterea conștientizării corporale și cultivarea unei stări de echilibru și bine.",
         "Este un moment de reconectare cu propriul corp, de ascultare și de relaxare profundă, într-un spațiu în care ritmul și intensitatea atingerii sunt adaptate fiecărei persoane.",
-        "O invitație la prezență, liniște și reconectare cu propriile senzații corporale."
+        "O invitație la prezență, liniște și reconectare cu propriile senzații corporale.",
       ],
       isGroup: true,
       price: "300lei",
       duration: "60min",
-      reserveLink: "https://wa.link/qfvsag"
+      reserveLink: "https://wa.link/qfvsag",
     },
     {
       name: "Terapie Reflexogenă",
@@ -62,12 +56,12 @@ services:
         "Reflexoterapia este o tehnică terapeutică bazată pe stimularea punctelor reflexogene de la nivelul tălpilor, considerate în această abordare ca fiind în corespondență cu diferite zone și sisteme ale corpului.",
         "Prin aplicarea unor presiuni specifice asupra punctelor reflexogene, sesiunea urmărește relaxarea profundă, susținerea stării generale de bine și stimularea mecanismelor naturale de autoreglare ale organismului.",
         "Tehnicile și intensitatea presiunii sunt adaptate sensibilității și nevoilor fiecărei persoane.",
-        "Este o invitație la relaxare, reconectare și echilibru."
+        "Este o invitație la relaxare, reconectare și echilibru.",
       ],
       isGroup: true,
       price: "175lei",
       duration: "35min",
-      reserveLink: "https://wa.link/qfvsag"
+      reserveLink: "https://wa.link/qfvsag",
     }
   ]
 location: "Harmonia Terra, București" #optional
@@ -75,7 +69,6 @@ locationUrl: "https://maps.app.goo.gl/pc7JtBoy2rN24LvGA" #optional
 contact: {
     email: "rodicaelenanastase@gmail.com", #optional
     phone: "0757572406",
-    instagram: "",
     whatsapp: "https://wa.link/qfvsag", #optional
   }
 ---
