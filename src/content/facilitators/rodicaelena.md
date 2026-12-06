@@ -2,7 +2,7 @@
 ---
 name: "Rodica Elena Nastase"
 featuredIndex: 3
-images: ["../images/rodica/rodica.png"]
+images: ["../images/rodica/Rodica.png"]
 tags: ["Terapeut Osteopat", "Terapeut Manual", "Masaj Terapeutic"]
 activities:
   [
