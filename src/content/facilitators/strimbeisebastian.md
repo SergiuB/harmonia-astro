@@ -1,6 +1,6 @@
 ---
 name: "Sebastian Strîmbei"
-featuredIndex: 8
+featuredIndex: 4
 images: ["../images/ssebastian/sebi.png"]
 tags: ["Terapeut", "Bodyworker"]
 activities: ["masaj", "osteopatie", "masaj-holistic"]
