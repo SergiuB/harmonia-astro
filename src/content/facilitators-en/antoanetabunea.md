@@ -41,6 +41,4 @@ contact: {
   }
 ---
 
-I am what you might call... a human being, a guardian of life stories, an architect of relationships through the Imago method, a guide through the labyrinth of thoughts, a restorer of souls, the "sum of the souls" I have helped smile again...
-
-Or, to put it another way, a psychotherapist with extensive experience in various forms of psychotherapy, a clinical psychologist, a systemic family therapist, an accredited Imago Relationship Therapist, and a Somatic Experiencing practitioner in training.
+I am what you might call... a human being, a guardian of life stories, an architect of relationships through the Imago method, a guide through the labyrinth of thoughts, a restorer of souls, the "sum of the souls" I have helped smile again... or, to put it another way, a psychotherapist with extensive experience in various forms of psychotherapy, a clinical psychologist, a systemic family therapist, an accredited Imago Relationship Therapist, and a Somatic Experiencing practitioner in training.
