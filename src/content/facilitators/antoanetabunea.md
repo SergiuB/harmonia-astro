@@ -1,7 +1,7 @@
 
 ---
 name: "Antoaneta Bunea"
-featuredIndex: 3
+featuredIndex: 2
 images: ["../images/antoaneta/Antoaneta.png"]
 tags: ["Psihoterapeut", "Psiholog Clinician", "Terapeut Relațional"]
 activities: ["psihoterapie"]
