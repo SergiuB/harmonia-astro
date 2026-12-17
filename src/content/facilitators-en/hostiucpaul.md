@@ -11,7 +11,7 @@ services:
       summary: "Holistic Therapy: Chinese Medicine",
       price: "200lei / 1000lei / 1500lei",
       duration: "75min / 6 sessions / 10 sessions",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Relaxation Massage",
@@ -23,7 +23,7 @@ services:
         ],
       price: "250lei / 310lei / 360lei",
       duration: "75min / 105min / 135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Therapeutic Massage",
@@ -36,7 +36,7 @@ services:
       isGroup: true,
       price: "280lei / 340lei / 390lei",
       duration: "75min / 105min / 135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Deep Tissue Massage",
@@ -49,7 +49,7 @@ services:
         ],
       price: "280lei / 340lei / 390lei",
       duration: "75min / 105min / 135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Reflexology",
@@ -62,7 +62,7 @@ services:
         ],
       price: "330lei",
       duration: "90min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7y3",
     },
     {
       name: "Ayurvedic Massage",
@@ -74,7 +74,7 @@ services:
         ],
       price: "370lei / 430lei ",
       duration: "105min / 135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Lomi Lomi",
@@ -86,7 +86,7 @@ services:
         ],
       price: "370 lei",
       duration: "105min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Balinese Massage",
@@ -98,7 +98,7 @@ services:
         ],
       price: "370 lei",
       duration: "105min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Thai Massage",
@@ -112,7 +112,7 @@ services:
         ],
       price: "370lei / 440lei",
       duration: "105min / 135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Herbal Thai Massage",
@@ -125,7 +125,7 @@ services:
         ],
       price: "380 lei",
       duration: "105min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Myofascial Release",
@@ -138,7 +138,7 @@ services:
         ],
       price: "440lei / 490lei",
       duration: "135min / 165min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Pedi Pudja Tibetan Reflexology",
@@ -149,7 +149,7 @@ services:
         ],
       price: "440 lei",
       duration: "135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Kinetotherapy",
@@ -157,7 +157,7 @@ services:
       description: ["Physiotherapy: Whole body"],
       price: "130lei / 190lei",
       duration: "30min / 60min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Chinese Massage",
@@ -170,7 +170,7 @@ services:
         ],
       price: "440lei",
       duration: "135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Moxibustion",
@@ -183,7 +183,7 @@ services:
         ],
       price: "90 lei",
       duration: "15min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Cupping",
@@ -196,7 +196,7 @@ services:
         ],
       price: "90 lei",
       duration: "15min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "QiNeiZang",
@@ -213,7 +213,7 @@ services:
         ],
       price: "390 lei",
       duration: "120min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Energy Analysis",
@@ -224,7 +224,7 @@ services:
         ],
       price: "150 lei",
       duration: "30min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Auriculotherapy",
@@ -235,7 +235,7 @@ services:
         ],
       price: "120 lei",
       duration: "20min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "GuaSha",
@@ -248,7 +248,7 @@ services:
         ],
       price: "340 lei",
       duration: "90min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Five elements reflexology",
@@ -259,7 +259,7 @@ services:
         ],
       price: "380 lei",
       duration: "105min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Ascending and tonification of yang",
@@ -270,7 +270,7 @@ services:
         ],
       price: "380 lei",
       duration: "105min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Flow restoration",
@@ -281,7 +281,7 @@ services:
         ],
       price: "550 lei",
       duration: "165min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Heavenly Healing Ritual",
@@ -293,7 +293,7 @@ services:
         ],
       price: "590 lei",
       duration: "180min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Revive the hidden essence",
@@ -304,7 +304,7 @@ services:
         ],
       price: "530 lei",
       duration: "165min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Extinguish the fire",
@@ -315,7 +315,7 @@ services:
         ],
       price: "510 lei",
       duration: "135min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Cold’s foe",
@@ -326,7 +326,7 @@ services:
         ],
       price: "590 lei",
       duration: "165min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Pacify the interior wind and calm the spirit",
@@ -337,7 +337,7 @@ services:
         ],
       price: "590 lei",
       duration: "165min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
     {
       name: "Asian delight and healing",
@@ -353,7 +353,7 @@ services:
         ],
       price: "580 lei",
       duration: "180min",
-      reserveLink: "https://wa.link/1by6y3",
+      reserveLink: "https://wa.link/fwwcw7",
     },
   ]
 location: "Harmonia Terra, Bucharest" #optional
