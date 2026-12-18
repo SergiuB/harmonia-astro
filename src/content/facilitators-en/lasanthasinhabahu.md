@@ -104,6 +104,7 @@ contact: {
   }
 ---
 
+THERAPIST BASED OUTSIDE BUCHAREST. OCCASIONAL AVAILABILITY FOR SESSIONS. PLEASE CONTACT US FOR DETAILS AND BOOKINGS.
 
 I am Lasantha, an Ayurveda and Spa Therapist from Sri Lanka. I began my career as a therapist in 1996 and have since dedicated my professional life to bodywork and holistic treatments.
 
