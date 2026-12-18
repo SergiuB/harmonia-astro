@@ -36,6 +36,8 @@ contact: {
   }
 ---
 
+THERAPIST BASED OUTSIDE BUCHAREST. OCCASIONAL AVAILABILITY FOR SESSIONS. PLEASE CONTACT US FOR DETAILS AND BOOKINGS.
+
 I am Oana, and I am here to guide you back to your space of POWER – on a journey to the pelvic space, at the root of your body, using therapeutic yoga for the pelvic space, breathing techniques, meditations, visualizations, massage, and reflection exercises – so that this territory becomes familiar to you and from which you can access your VITAL and CREATIVE FORCE.
 
 The specializations that support me in this mission are:
