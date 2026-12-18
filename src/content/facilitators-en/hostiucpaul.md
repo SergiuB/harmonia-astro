@@ -366,7 +366,7 @@ contact: {
     instagram: "https://www.instagram.com/tianfu_heavenly_healing", #optional
   }
 ---
-THIS FACILITATOR HAS RELOCATED ABROAD AND IS NO LONGER AVAILABLE FOR SESSIONS IN ROMANIA.
+THERAPIST BASED OUTSIDE BUCHAREST. OCCASIONAL AVAILABILITY FOR SESSIONS. PLEASE CONTACT US FOR DETAILS AND BOOKINGS.
 
 Passionate about traditional and holistic medicine, sport, nature, the universe and people, I seek to know each individual by considering the physical, mental, spiritual, emotional and energetic aspects — what makes us whole beings on this wonderful planet.
 I hold a degree in physiotherapy and special motor skills, which was the start of my career as a therapist. After completing studies in this branch of modern science something felt incomplete about the whole human being; I kept asking where the other aspects of our being are. Not long after, I had the opportunity to go to China to study and learn the secrets of traditional Chinese medicine and absorb the wisdom of Buddhist and Taoist teachings.
