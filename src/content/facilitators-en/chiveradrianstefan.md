@@ -89,6 +89,7 @@ contact:
   instagram: "https://www.instagram.com/cu_leac?igsh=MWJtYmRpY2c2c2gzeg%3D%3D&utm_source=qr"
   whatsapp: "https://wa.link/cn2hbs"
 ---
+THERAPIST BASED OUTSIDE BUCHAREST. OCCASIONAL AVAILABILITY FOR SESSIONS. PLEASE CONTACT US FOR DETAILS AND BOOKINGS.
 
 What defines me in my work with people is the ability to listen even beyond words. I believe that gentle touch, offered with love and presence, can bring relief even to the deepest wounds. For me, the feeling of calm and safety—like the caress from a grandmother’s lap—and pure love, without attachment, are the true remedies for the soul’s suffering.
 
