@@ -356,7 +356,7 @@ contact: {
     instagram: "https://www.instagram.com/tianfu_heavenly_healing", #optional
   }
 ---
-FACILITATORUL S-A MUTAT ÎN AFARA ȚĂRII ȘI NU MAI ESTE DISPONIBIL PENTRU SESIUNI.
+TERAPEUT CU ACTIVITATE ÎN AFARA BUCUREȘTIULUI. DISPONIBILITATE OCAZIONALĂ PENTRU SESIUNI. VĂ RUGĂM SĂ NE CONTACTAȚI PENTRU DETALII ȘI PROGRAMĂRI.
 
 Pasionat de medicină tradițională, holistic, sport, natură, univers, oameni și de a cunoaște fiecare individ în parte luând în considerare partea fizică, psihică, spirituală, emoțională și energetică, practic ceea ce ne face pe noi să fim ființele “întregi” de pe minunata noastră planetă.
 Sunt licențiat în kinetoterapie și motricitate specială, acesta fiind începutul meu ca terapeut. După finalizarea studiilor in această ramură a științei moderne ceva nu era ca un întreg in ceea ce priveste omul, mă tot întrebam, unde sunt celelalte aspecte ale ființei noastre? Dar nu a trecut mult timp și mi-a apărut în cale oportunitatea de a pleca în China, de a studia si de a cunoaște tainele medicinei tradiționale chinezești și să deprind din înțelepciunea povețelor budiste și taoiste.
