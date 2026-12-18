@@ -103,7 +103,7 @@ contact: {
     instagram: "", #optional
   }
 ---
-
+TERAPEUT CU ACTIVITATE ÎN AFARA BUCUREȘTIULUI. DISPONIBILITATE OCAZIONALĂ PENTRU SESIUNI. VĂ RUGĂM SĂ NE CONTACTAȚI PENTRU DETALII ȘI PROGRAMĂRI.
 
 Sunt Lasantha, terapeut Ayurveda și Spa din Sri Lanka. Mi-am început cariera ca terapeut în 1996 și, de atunci, mi-am dedicat activitatea terapiilor corporale și tratamentelor holistice.
 
