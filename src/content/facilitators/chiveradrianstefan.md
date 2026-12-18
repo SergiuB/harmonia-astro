@@ -118,6 +118,8 @@ contact: {
   }
 ---
 
+TERAPEUT CU ACTIVITATE ÎN AFARA BUCUREȘTIULUI. DISPONIBILITATE OCAZIONALĂ PENTRU SESIUNI. VĂ RUGĂM SĂ NE CONTACTAȚI PENTRU DETALII ȘI PROGRAMĂRI.
+
 Ceea ce mă definește în lucrul cu oamenii este capacitatea de a asculta chiar și dincolo de cuvinte. Cred că atingerea blândă, oferită cu dragoste și prezență, poate aduce alinare chiar și celor mai adânci răni. Pentru mine, sentimentul de liniște și siguranță, asemenea mângâierii din poala bunicii; și iubirea pură, fără atașament, sunt adevărat leac pentru suferința sufletului.
 
 Încă din copilărie am început să descopăr și să folosesc zestrea pe care am primit-o de la Dumnezeu. În timp, am învățat să ascult, nu doar să aud, și să văd, nu doar să privesc.
