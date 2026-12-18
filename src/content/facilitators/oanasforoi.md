@@ -35,6 +35,8 @@ contact: {
   }
 ---
 
+TERAPEUT CU ACTIVITATE ÎN AFARA BUCUREȘTIULUI. DISPONIBILITATE OCAZIONALĂ PENTRU SESIUNI. VĂ RUGĂM SĂ NE CONTACTAȚI PENTRU DETALII ȘI PROGRAMĂRI.
+
 Sunt Oana, sunt aici să te ghidez înapoi spre spațiul tău de PUTERE - într-o călătorie spre spațiul pelvin, la rădăcina corpului tău, folosind Yoga terapeutică pentru spațiul pelvin, tehnici de respirație, meditații, vizualizare, masaj, exerciții de reflecție - pentru ca acest teritoriu să îți devină unul cunoscut și din care îți poți accesa FORȚA VITALĂ și CREATOARE.
 
 Specializările care mă susțin pentru această misiune sunt:
