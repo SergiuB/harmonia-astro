@@ -8,7 +8,7 @@ services:
   [
        {
   name: "REBORN",
-  summary: "Signature Bodywork",
+  summary: "*Tariful actual valabil până la 31.01.2027* | Signature Bodywork",
   description:
     [
       "REBORN este experiența signature a metodei Tiberiu Bozi și reprezintă cea mai completă formă de bodywork pe care o ofer. Cele 120 de minute permit timp suficient pentru ca fiecare etapă a sesiunii să se desfășoare fără grabă, respectând ritmul natural al corpului.",
@@ -26,7 +26,7 @@ services:
       "*Reprogramările sau anulările, indiferent de motiv, trebuie efectuate cu cel puțin 48 de ore înainte de sesiune. În cazul reprogramărilor sau anulărilor cu mai puțin de 48 de ore înainte, se va pierde sesiunea dacă dețineți un giftcard sau un abonament, iar în cazul plăților individuale, avansul de 50% nu va fi returnat.",
     ],
   isGroup: true,
-  price: "~800lei~ *700lei*",
+  price: "~800lei~ **700lei**",
   duration: "120min",
   reserveLink: "https://app.simplymeet.me/harmoniaoptima/reborn",
 },
