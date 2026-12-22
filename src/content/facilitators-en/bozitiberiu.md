@@ -28,7 +28,7 @@ services:
       "*Appointments may be rescheduled or cancelled up to 48 hours before the session. For cancellations or rescheduling requests made less than 48 hours in advance, the session will be deducted from your membership or gift card, or the 50% deposit will be retained for individual bookings.",
     ],
   isGroup: true,
-  price: "~700lei~ **800lei**",
+  price: "~800lei~ **700lei**",
   duration: "120min",
   reserveLink: "https://app.simplymeet.me/harmoniaoptima/harmonicreborn",
 },
